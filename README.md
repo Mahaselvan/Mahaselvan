@@ -6,13 +6,17 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
   <img src="https://komarev.com/ghpvc/?username=Mahaselvan&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
 </p>
 
-## About Me
-- 🎓 B.E, Information Technology at St. Joseph's College of Engineering , India
-- 🌱 I’m currently working on <b>AI Based Campus Navigator System</b>
-- 🔭 I’m currently learning <b>Devops , Machine Learning & AWS</b>
-- 💬 Ask me about <b>Web Development,Cyber Security</b>
-- 😄 Pronouns: He,Him.
-- 📫 How to reach me: **mahaselvanoffl@gmail.com**
+---
+
+## 👨‍💻 About Me
+- 🎓 B.E, Information Technology at St. Joseph's College of Engineering, India  
+- 🌱 Working on **AI Based Campus Navigator System**  
+- 🔭 Learning **DevOps, Machine Learning & AWS**  
+- 💬 Ask me about **Web Development, Cyber Security**  
+- 😄 Pronouns: He/Him  
+- 📫 Reach me: **mahaselvanoffl@gmail.com**
+
+---
 
 ## 🔗 Connect with Me
 
@@ -28,64 +32,76 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
   </a>
 </p>
 
-## Tech Stack
+---
 
-### Languages
+## ⚡ Tech Stack
+
+### 💻 Languages
 ![Skills](https://skillicons.dev/icons?i=c,java,python,js)
 
-### Web Development
+### 🌐 Web Development
 ![Skills](https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,tailwind,vite)
 
-### Frameworks & Libraries
+### 🧩 Frameworks & Libraries
 ![Skills](https://skillicons.dev/icons?i=react,spring)
 
-### Databases
+### 🗄️ Databases
 ![Skills](https://skillicons.dev/icons?i=mysql,mongodb)
 
-### App Dev
+### 📱 App Development
 ![Skills](https://skillicons.dev/icons?i=react)
 
-### DevOps
+### ⚙️ DevOps
 ![Skills](https://skillicons.dev/icons?i=docker,jenkins,kubernetes)
 
-### Cloud / Hosting
+### ☁️ Cloud / Hosting
 ![Skills](https://skillicons.dev/icons?i=aws,netlify,vercel)
 
-### Tools & IDEs
+### 🛠️ Tools & IDEs
 ![Skills](https://skillicons.dev/icons?i=vscode,postman,git,github,windows)
 
-## 📊 GitHub & Coding Stats
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&count_private=true&theme=radical" alt="stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mahaselvan&theme=dark&background=0d1117&border=00ff00&stroke=00ff00&ring=00ff00&fire=00ff00&currStreakLabel=00ff00&currStreakNum=00ff00&sideNums=ffffff&sideLabels=ffffff&dates=00ff00" alt="streak"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true" />
- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=86400" alt="" />
-</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=github-compact&hide_border=true&area=true" alt="activity graph"/>
+  <img src="https://streak-stats.demolab.com?user=Mahaselvan&theme=tokyonight&hide_border=true" />
 </p>
+
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/mahaselvan?theme=dark&font=Lexend&ext=contest"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+## 🧠 LeetCode Stats
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/mahaselvan?theme=dark&font=Lexend&ext=contest" />
+</p>
+
+---
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
 </p>
