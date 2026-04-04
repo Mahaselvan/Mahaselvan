@@ -75,6 +75,18 @@
 
 ---
 
+## 🧠 LeetCode Stats & Badges
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/mahaselvan?theme=dark&font=Lexend&ext=contest"/>
+</p>
+
+<p align="center">
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark"/>
+</p>
+
+---
+
 ## 📌 Current Focus
 - Full-stack applications using **MERN & Spring Boot**
 - REST API development and database integration
