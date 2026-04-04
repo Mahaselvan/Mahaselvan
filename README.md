@@ -79,11 +79,6 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=tokyonight&no-frame=true&row=1&column=6"/>
 </p>
-
----
-
-## ✨ Cool Extras
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,100:0066ff&height=120&section=footer"/>
 </p>
