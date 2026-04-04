@@ -1,7 +1,7 @@
 
 ## Welcome to My Profile! 👋 
 
-I'm Mahaselvan, a passionate Full Stack Developer from St. Joseph's College of Engineering
+I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast from **St. Joseph's College of Engineering**.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mahaselvan&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
@@ -14,7 +14,6 @@ I'm Mahaselvan, a passionate Full Stack Developer from St. Joseph's College of E
 - 💬 Ask me about <b>Web Development,Cyber Security</b>
 - 😄 Pronouns: He,Him.
 - 📫 How to reach me: **mahaselvanoffl@gmail.com**
-.
 
 ## 🔗 Connect with Me
 
