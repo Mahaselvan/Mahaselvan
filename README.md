@@ -17,9 +17,15 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 ## 🔗 Connect with Me
 
 <p align="left">
-  <a href="mailto:mahaselvanoffl@gmail.com"><img src="https://img.shields.io/badge/Email-Me-informational?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mahaselvans/"><img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/Mahaselvan/"><img src="https://img.shields.io/badge/LeetCode-Profile-yellow?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="mailto:mahaselvanoffl@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Me-informational?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mahaselvans/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/Mahaselvan/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-yellow?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
 </p>
 
 ## Tech Stack
@@ -48,18 +54,21 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 ### Tools & IDEs
 ![Skills](https://skillicons.dev/icons?i=vscode,postman,git,github,windows)
 
-## 📊 GitHub & Coding Stats
+## GitHub Stats
+
 <p align="center">
   <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&count_private=true&theme=radical" alt="stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mahaselvan&theme=dark&background=0d1117&border=00ff00&stroke=00ff00&ring=00ff00&fire=00ff00&currStreakLabel=00ff00&currStreakNum=00ff00&sideNums=ffffff&sideLabels=ffffff&dates=00ff00" alt="streak"/>
+  <img src="https://streak-stats.demolab.com?user=Mahaselvan&theme=dark&background=0d1117&border=00ff00&stroke=00ff00&ring=00ff00&fire=00ff00&currStreakLabel=00ff00&currStreakNum=00ff00&sideNums=ffffff&sideLabels=ffffff&dates=00ff00" alt="streak"/>
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&theme=gotham&hide_border=false&layout=compact" alt="top-langs" />
 </p>
+
+## 📊 GitHub & Coding Stats
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -67,17 +76,17 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=github-compact&hide_border=true&area=true"/>
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=github-compact&hide_border=true&area=true" alt="activity graph"/>
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="trophies" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="footer"/>
 </p>
