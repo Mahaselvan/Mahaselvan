@@ -65,12 +65,8 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&theme=gotham&hide_border=false&layout=compact" alt="top-langs" />
-</p>
-
-<p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+ <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true" alt="top-langs" />
 </p>
 
 <p align="center">
