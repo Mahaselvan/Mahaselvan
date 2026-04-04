@@ -74,17 +74,11 @@
 </p>
 
 ---
-
-## 🧠 LeetCode Stats & Badges
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/mahaselvan?theme=dark&font=Lexend&ext=contest"/>
-</p>
+## 🧠 LeetCode Badges
 
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark"/>
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" alt="leetcode badges"/>
 </p>
-
 ---
 
 ## 📌 Current Focus
