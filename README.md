@@ -74,14 +74,10 @@
 </p>
 
 ---
-## 🧠 LeetCode Achievements
+## 🧠 LeetCode Badges
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/mahaselvan?theme=dark&font=Lexend&ext=contest" />
-</p>
-
-<p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark&border=border&animated=true" />
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark&border_radius=12&title_color=00ffcc&label_color=0f172a&icon_color=00ffcc&animated=true" />
 </p>
 
 ---
