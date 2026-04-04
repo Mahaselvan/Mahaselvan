@@ -70,7 +70,7 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
 </p>
 
 <p align="center">
