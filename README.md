@@ -77,9 +77,14 @@
 
 ## 🧠 LeetCode Badges
 
-| |
-|:--:|
-| <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" width="70%"> |
+<div align="center">
+  <img 
+    src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" 
+    width="70%" 
+  />
+</div>
+
+<br/>
 
 ---
 
