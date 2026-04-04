@@ -78,8 +78,12 @@
 ## 🧠 LeetCode Badges
 
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark&layout=horizontal" alt="leetcode badges"/>
-</p>
+ 
+<img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/45d3f23e-de92-444a-9d21-90374e756609" />
+<img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/207f7f2c-9ffe-4b91-bbdd-2a36e3dbabe2" />
+<img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/2ea06cfd-a655-4ad3-aeb8-9a416c052761" />
+</P>
+
 
 
 ---
