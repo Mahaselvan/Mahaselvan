@@ -78,7 +78,11 @@
 ## 🧠 LeetCode Badges
 
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" width="600"/>
+  <img height="85" src="https://assets.leetcode.com/static_assets/others/50-days-badge-2026.png"/>
+  &nbsp;&nbsp;&nbsp;
+  <img height="85" src="https://assets.leetcode.com/static_assets/others/feb-leetcoding-challenge-2026.png"/>
+  &nbsp;&nbsp;&nbsp;
+  <img height="85" src="https://assets.leetcode.com/static_assets/others/top-sql-50.png"/>
 </p>
 
 ---
