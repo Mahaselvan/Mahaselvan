@@ -74,10 +74,12 @@
 </p>
 
 ---
-## 🧠 LeetCode Badges
+## 🏅 LeetCode Achievements
 
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" alt="leetcode badges"/>
+  <img src="https://img.shields.io/badge/Problems%20Solved-500+-brightgreen?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Contest%20Rating-Top%2010%25-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LeetCode-Active-yellow?style=for-the-badge&logo=leetcode"/>
 </p>
 ---
 
