@@ -87,11 +87,11 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=radical&no-frame=true&no-bg=true&margin-w=8"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10" />
 </p>
 
-
+---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
 </p>
