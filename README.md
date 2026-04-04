@@ -83,19 +83,6 @@
 
 ---
 
-## 🧠 LeetCode
-
-<p align="center">
-  <img width="60%" src="https://leetcard.jacoblin.cool/mahaselvan?theme=tokyonight&ext=contest"/>
-</p>
-
-<p align="center">
-  <img height="90" src="https://assets.leetcode.com/static_assets/others/50-days-badge-2026.png"/>
-  <img height="90" src="https://assets.leetcode.com/static_assets/others/feb-leetcoding-challenge-2026.png"/>
-</p>
-
----
-
 ## 📌 Current Focus
 - Full-stack applications using **MERN & Spring Boot**
 - REST API development and database integration
