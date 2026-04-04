@@ -77,9 +77,7 @@
 ## 🧠 LeetCode Badges
 
 <p align="center">
-  <img width="80%" 
-       src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" 
-       alt="leetcode badges"/>
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" width="70%" style="display: block; margin: auto;" />
 </p>
 
 ---
