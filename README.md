@@ -74,6 +74,7 @@
 </p>
 
 ---
+
 ## 🧠 LeetCode Badges
 
 <div align="center">
@@ -82,6 +83,7 @@
     width="70%"
   />
 </div>
+
 ---
 
 ## 📌 Current Focus
