@@ -58,7 +58,7 @@
 
 ---
 
-## 📈 Contribution Graph (FIXED ✅)
+## 📈 Contribution Graph 
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=tokyo-night&area=true&hide_border=true"/>
@@ -74,7 +74,7 @@
 
 ---
 
-## 🏆 GitHub Trophies (FIXED ✅)
+## 🏆 GitHub Trophies 
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=tokyonight&no-frame=true&row=1&column=6"/>
