@@ -10,9 +10,10 @@
 ## 🧠 About Me
 
 - 🎓 B.E. Information Technology – St. Joseph's College of Engineering  
-- 🤖 Building: **AI Based Campus Navigator System**  
-- 🌱 Learning: **DevOps | Machine Learning | AWS**  
-- 💬 Ask me about: **Web Dev & Cyber Security**  
+- Building projects using **MERN Stack & Spring Boot**
+- Strong foundation in **DSA & problem-solving**
+- Focused on **product-based company placements**
+- Tech interests: **Web Development, Java, Spring Boot, MERN** 
 - 📫 Email: **mahaselvanoffl@gmail.com**
 
 ---
@@ -52,7 +53,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true"/>
+
   <img width="48%" src="https://streak-stats.demolab.com?user=Mahaselvan&theme=tokyonight&hide_border=true"/>
 </p>
 
@@ -74,11 +75,13 @@
 
 ---
 
-## 🏆 GitHub Trophies 
+## 📌 Current Focus
+- Full-stack applications using **MERN & Spring Boot**
+- REST API development and database integration
+- Improving **DSA & LeetCode performance**
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
+---
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,100:0066ff&height=120&section=footer"/>
 </p>
