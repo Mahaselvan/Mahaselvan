@@ -54,7 +54,7 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 ### Tools & IDEs
 ![Skills](https://skillicons.dev/icons?i=vscode,postman,git,github,windows)
 
-## GitHub Stats
+## 📊 GitHub & Coding Stats
 
 <p align="center">
   <img src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&count_private=true&theme=radical" alt="stats" />
@@ -68,8 +68,6 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&theme=gotham&hide_border=false&layout=compact" alt="top-langs" />
 </p>
 
-## 📊 GitHub & Coding Stats
-
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mahaselvan&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahaselvan&layout=compact&theme=tokyonight&hide_border=true" />
@@ -77,6 +75,9 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
 
 <p align="center">
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=github-compact&hide_border=true&area=true" alt="activity graph"/>
+</p>
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/mahaselvan?theme=dark&font=Lexend&ext=contest"/>
 </p>
 
 ## 🏆 GitHub Trophies
