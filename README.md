@@ -80,10 +80,6 @@ I'm **Mahaselvan**, a passionate **Full Stack Developer** and tech enthusiast fr
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mahaselvan&theme=github-compact&hide_border=true&area=true"/>
 </p>
 
-<p align="center">
-  <img width="70%" src="https://leetcard.jacoblin.cool/Mahaselvan?theme=dark&font=Lexend&ext=contest"/>
-</p>
-
 ## 🏆 GitHub Trophies
 
 <p align="center">
