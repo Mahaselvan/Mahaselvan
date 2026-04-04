@@ -78,11 +78,11 @@
 ## 🧠 LeetCode Badges
 
 <p align="center">
-  <img height="90" src="https://leetcode.com/static/images/badges/2023/png/2023-50.png"/>
-  <img height="90" src="https://leetcode.com/static/images/badges/2023/png/2023-100.png"/>
-  <img height="90" src="https://leetcode.com/static/images/badges/2023/png/2023-200.png"/>
+  <img 
+    src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark&layout=horizontal" 
+    width="80%" 
+  />
 </p>
-
 ---
 
 ## 📌 Current Focus
