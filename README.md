@@ -74,10 +74,12 @@
 </p>
 
 ---
-## 🧠 LeetCode Badges
+## 🏅 LeetCode Badges
 
 <p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=mahaselvan&theme=dark" alt="leetcode badges"/>
+  <img height="100" src="https://assets.leetcode.com/static_assets/others/50-days-badge-2026.png"/>
+  <img height="100" src="https://assets.leetcode.com/static_assets/others/feb-leetcoding-challenge-2026.png"/>
+  <img height="100" src="https://assets.leetcode.com/static_assets/others/top-sql-50.png"/>
 </p>
 
 ---
