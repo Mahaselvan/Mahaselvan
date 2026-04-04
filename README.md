@@ -75,12 +75,12 @@
 
 ---
 
-## 🧠 LeetCode Achievements
+## 🧠 LeetCode Badges
 
 <p align="center">
-  <img height="80" src="https://assets.leetcode.com/static_assets/others/50-days-badge-2026.png"/>
-  <img height="80" src="https://assets.leetcode.com/static_assets/others/feb-leetcoding-challenge-2026.png"/>
-  <img height="80" src="https://assets.leetcode.com/static_assets/others/top-sql-50.png"/>
+  <img height="90" src="https://leetcode.com/static/images/badges/2023/png/2023-50.png"/>
+  <img height="90" src="https://leetcode.com/static/images/badges/2023/png/2023-100.png"/>
+  <img height="90" src="https://leetcode.com/static/images/badges/2023/png/2023-200.png"/>
 </p>
 
 ---
