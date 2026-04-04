@@ -93,13 +93,6 @@
 - REST API development and database integration
 - Improving **DSA & LeetCode performance**
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mahaselvan&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
 
 ---
 <p align="center">
